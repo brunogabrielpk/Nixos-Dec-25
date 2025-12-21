@@ -19,7 +19,10 @@
     pkgs.docker
     pkgs.unzip
     pkgs.docker-compose
-
+    pkgs.dbeaver-bin
+    pkgs.anydesk
+    pkgs.xrdp
+    pkgs.unixtools.netstat
 
 
     # Unstable packages (trying to get zed from unstable)

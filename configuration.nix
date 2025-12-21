@@ -209,6 +209,10 @@
     enable = true;
   };
 
+  # Download buffer size
+  nix.settings.download-buffer-size = 524288000;
+
+
   
   # List packages installed in system profile. To search, run:
   # $ nix search wget
